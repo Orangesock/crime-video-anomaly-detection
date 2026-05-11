@@ -1,0 +1,14 @@
+# Ignore the heavy model weights
+*.pth
+*.pt
+
+# Ignore dataset artifacts
+*.zip
+*.zip.*
+data/
+UCF_Crime/
+Flow Features/
+
+# System junk
+.DS_Store
+.ipynb_checkpoints/
